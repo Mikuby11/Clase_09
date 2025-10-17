@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="" />
+        <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors" />
+        <meta name="generator" content="Astro v5.13.2" />
+        
+        <title>Portafolio 2.0</title>
+    
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="icon" href="/docs/5.3/assets/img/favicons/favicon.ico" />
+        <meta name="theme-color" content="#712cf9" />
+        <style>
+            .b-example-divider {
+                width: 100%;
+                height: 3rem;
+                background-color: #0000001a;
+                border: solid rgba(0, 0, 0, 0.15);
+                border-width: 1px 0;
+                box-shadow: inset 0 0.5em 1.5em #0000001a, inset 0 0.125em 0.5em #00000026;
+            }
+            .b-example-vr {
+                flex-shrink: 0;
+                width: 1.5rem;
+                height: 100vh;
+            }
+            .bi {
+                vertical-align: -0.125em;
+                fill: currentColor;
+            }
+            .nav-scroller {
+                position: relative;
+                z-index: 2;
+                height: 2.75rem;
+                overflow-y: hidden;
+            }
+            .nav-scroller .nav {
+                display: flex;
+                flex-wrap: nowrap;
+                padding-bottom: 1rem;
+                margin-top: -1px;
+                overflow-x: auto;
+                text-align: center;
+                white-space: nowrap;
+                -webkit-overflow-scrolling: touch;
+            }
+            .btn-bd-primary {
+                --bd-violet-bg: #712cf9;
+                --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+                --bs-btn-font-weight: 600;
+                --bs-btn-color: var(--bs-white);
+                --bs-btn-bg: var(--bd-violet-bg);
+                --bs-btn-border-color: var(--bd-violet-bg);
+                --bs-btn-hover-color: var(--bs-white);
+                --bs-btn-hover-bg: #6528e0;
+                --bs-btn-hover-border-color: #6528e0;
+                --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+                --bs-btn-active-color: var(--bs-btn-hover-color);
+                --bs-btn-active-bg: #5a23c8;
+                --bs-btn-active-border-color: #5a23c8;
+            }
+            .bd-mode-toggle {
+                z-index: 1500;
+            }
+            .bd-mode-toggle .bi {
+                width: 1em;
+                height: 1em;
+            }
+            .bd-mode-toggle .dropdown-menu .active .bi {
+                display: block !important;
+            }
+        </style>
+    </head> <!--dejar en 70 lineas-->
+    <body>
+        <header>
+            <div class="collapse" id="navbarHeader">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-8 col-md-7 py-4">
+                            <h4>Acerca de</h4>
+                            <p class="text-body-secondary">
+                                Add some information about the album below, the author, or any other background context. Make it a few sentences long so folks can pick up some informative tidbits. Then, link them off to some social
+                                networking sites or contact information.
+                            </p>
+                        </div>
+                        <div class="col-sm-4 offset-md-1 py-4">
+                            <h4>Contacto</h4>
+                            <ul class="list-unstyled">
+                                <li><a href="#" class="text-white">Follow on X</a></li>
+                                <li><a href="#" class="text-white">Like on Instagram</a></li>
+                                <li><a href="#" class="text-white">Email me</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar navbar-dark bg-dark shadow-sm">
+                <div class="container">
+                    <a href="#" class="navbar-brand d-flex align-items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" class="me-2" viewBox="0 0 24 24">
+                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                            <circle cx="12" cy="13" r="4"></circle>
+                        </svg>
+                        <strong>Album</strong>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section class="py-5 text-center container">
+                <div class="row py-lg-5">
+                    <div class="col-lg-6 col-md-8 mx-auto">
+                        <h1 class="fw-light">Fernanda Humeres - Diseñadora integral</h1>
+                        <p class="lead text-body-secondary">Soy una estudiante de 5to semestre de diseño integral en la Pontificia Universidad Católica, me gusta mucho el diseño digital, la impresión 3D y ahora también la programación! Mi punto débil es un poco la formulación y el diseño gráfico, pero estoy trabajando para mejorar.</p>
+                        <p><a href="#" class="btn btn-primary my-2">Página Principal</a> <a href="#" class="btn btn-secondary my-2">Ejercicio anterior</a></p>
+                    </div>
+                </div>
+            </section>
+            <div class="album py-5 bg-body-tertiary">
+                <div class="container">
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3" id="portafolio">
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer class="text-body-secondary py-5">
+            <div class="container">
+                <p class="float-end mb-1"><a href="#">Back to top</a></p>
+                <p class="mb-1">Album example is &copy; Bootstrap, but please download and customize it for yourself!</p>
+                <p class="mb-0">New to Bootstrap? <a href="/">Visit the homepage</a> or read our <a href="/docs/5.3/getting-started/introduction">getting started guide</a>.</p>
+            </div>
+        </footer>
+        <script src="/docs/5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" class="astro-vvvwv3sm"></script>
+
+        <script>
+            const trabajos = [ 
+                {
+                    imagen: "img/1.png",
+                    titulo: "Muñeca Bauhaus",
+                    categoria:"Conceptualización",
+                    descripcion: "Muñeca de Historia para el diseño, basada en el ballet del Bauhaus"
+                },
+                {
+                    imagen: "img/2.png",
+                    titulo: "Cuchillos identicos",
+                    categoria: "Laboratorio de prototipado",
+                    descripcion: "Cuchillos basados en una kunai japonesa, hecha de acrílico verde y madera de alerce"
+                },
+                {
+                    imagen: "img/3.png",
+                    titulo: "Boomerang impresión 3D",
+                    categoria: "Elaboración digital",
+                    descripcion: "Boomerang molde a escala de PLA café"
+                },
+                {
+                    imagen: "img/4.png",
+                    titulo: "Taller 4: De vuelta a Casa (Juego de mesa)",
+                    categoria: "Proyecto Examen",
+                    descripcion: "Juego de mesa para adultos mayores que se estan adaptando nuevamente a la comunidad luego de vivir en la calle"
+                },
+                {
+                    imagen: "img/5.png",
+                    titulo: "Taller 4: ClickNotes (Notas magnéticas)",
+                    categoria: "Proyecto Examen",
+                    descripcion: "Trabajo de papelería, diseño para hombre referenciado de cubos rubik, magnético, hecho a mano"
+                },
+                {
+                    imagen: "img/6.png",
+                    titulo: "Llaveros personalizados",
+                    categoria: "Elaboración digital",
+                    descripcion: "Elaboración e impresión de llaveros para pyme de ilustración"
+                },
+                {
+                    imagen: "img/7.png",
+                    titulo: "Bolso con serigrafía",
+                    categoria: "Laboratorio de prototipado",
+                    descripcion: "Bolso hecho a mano con serigrafía geométrica"
+                },
+                {
+                    imagen: "img/8.png",
+                    titulo: "Katana de Tomioka Giyuu",
+                    categoria: "Elaboración digital",
+                    descripcion: "Katana del anime Demon Slayer del personaje Tomioka Giyuu pintada a mano"
+                },
+                {
+                    imagen: "img/9.png",
+                    titulo: "Taller 4: Book (proceso)",
+                    categoria: "Proyecto Examen",
+                    descripcion: "Libro que detalla el proceso del estudiante a través de las etapas"
+                },
+                {
+                    imagen: "img/10.png",
+                    titulo: "Contramoldes y moldes de pellet biosustentables",
+                    categoria: "Elaboración digital",
+                    descripcion: "Elaboración de Pellets para viñedos de Cabernet Sauvignon"
+                },  
+                {
+                    imagen: "img/11.jpg",
+                    titulo: "VitaCepas",
+                    categoria: "Proyecto Examen",
+                    descripcion: "Elaboración de Pellets para viñedos de Cabernet Sauvignon (final)"
+                },  
+                {
+                    imagen: "img/12.png",
+                    titulo: "Mochiko",
+                    categoria: "Proyecto Examen",
+                    descripcion: "Elaboración de packaging y marca de dulces japoneses: Mochis"
+                }, 
+                ];
+
+                const portafolio = document.getElementById("portafolio");
+
+                trabajos.forEach(trabajo => {
+                        const item = document.createElement("div");
+                        item.className = 'col';
+
+                        item.innerHTML = `
+                        <div class="card shadow-sm h-100"><img src="${trabajo.imagen}" class="card-img-top" alt="${trabajo.titulo}" style="height: 225px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">${trabajo.titulo}</h5>
+                        <p class="card-text">${trabajo.descripcion}</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group">
+                                <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                                <button type="button" class="btn btn-sm btn-outline-secondary">Editar</button>
+                            </div>
+                            <small class="text-body-secondary">${trabajo.categoria}</small>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+                        portafolio.appendChild(item);
+
+                        });
+
+        </script>
+    </body>
+</html>
